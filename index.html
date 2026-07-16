@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster | SkillCraft Task 03</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <main class="quiz-container">
+        
+        <section id="start-screen" class="screen active">
+            <h1><i class="fa-solid fa-brain"></i> QuizMaster</h1>
+            <p>Test your web development knowledge.</p>
+            <button id="start-btn" class="btn primary-btn">Start Quiz</button>
+        </section>
+
+        <section id="quiz-screen" class="screen">
+            <header class="quiz-header">
+                <span id="question-tracker">Question 1 of 5</span>
+                <span id="score-tracker">Score: 0</span>
+            </header>
+            
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+
+            <div id="question-container" class="question-container">
+                <h2 id="question-text">Question text goes here?</h2>
+                <div id="answer-options" class="answer-options">
+                    </div>
+            </div>
+            
+            <div class="quiz-footer">
+                <button id="next-btn" class="btn secondary-btn" disabled>Next Question <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </section>
+
+        <section id="result-screen" class="screen">
+            <h2>Quiz Completed!</h2>
+            <div class="score-display">
+                <p>Your Final Score:</p>
+                <h3 id="final-score">0/5</h3>
+                <p id="feedback-message">Great job!</p>
+            </div>
+            <button id="restart-btn" class="btn primary-btn"><i class="fa-solid fa-rotate-right"></i> Play Again</button>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
